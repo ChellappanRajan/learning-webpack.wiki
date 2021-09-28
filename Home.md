@@ -1,0 +1,14 @@
+Problem
+     There are two ways we can load scripts in html page. One is creating new js file adding using script src attribute.
+     Another way is to add inline scripts.
+      
+   But these two approach are not scalable.
+   It will create lot of issue like data scope leak.
+   Avoid this we can use IIFE. 
+   
+Node Js
+   Node js is repl or program for runnuing js code. In node js there is no DOM. How we will inculde script?
+     For this nodejs come with some module It's called commonJS.
+ 
+CommonJS resolution algorithm are veryslow since it's synchronus. Circular reference Isuue.
+Npm is package registry to share common js module codes.
