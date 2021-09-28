@@ -17,3 +17,5 @@ To publish webmodule on npm we need
 Linkers/Bundlers
 
 ESM completely different from ES2015 Module
+
+ESM for browser is very slow.
