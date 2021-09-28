@@ -12,3 +12,5 @@ Node Js
  
 CommonJS module has no browser support, Common JS Resolution algorithm are veryslow since it's synchronus. Circular reference Isuue.
 Npm is package registry to share common js module codes.
+
+Linkers/B
