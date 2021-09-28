@@ -10,5 +10,5 @@ Node Js
    Node js is repl or program for runnuing js code. In node js there is no DOM. How we will inculde script?
      For this nodejs come with some module It's called commonJS.
  
-CommonJS resolution algorithm are veryslow since it's synchronus. Circular reference Isuue.
+CommonJS module has no browser support, Common JS Resolution algorithm are veryslow since it's synchronus. Circular reference Isuue.
 Npm is package registry to share common js module codes.
