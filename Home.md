@@ -38,4 +38,6 @@ Tell webpack where to put the compiled code
 Loaders
  Basically module it will take source file and modified the source.
 
+Plugins
+   Add additional functionalities in webpack. More access to compiler API.
 
