@@ -20,4 +20,11 @@ ESM completely different from ES2015 Module
 
 ESM for browser is very slow.
 
-Webpack is module bundler for all module sytem.
+Webpack is module bundler for all module system.
+
+Webpack config
+
+webpack.config.js
+It will start with single entry file
+index-->some module-->othermodule
+entry: where we define the entry file.
