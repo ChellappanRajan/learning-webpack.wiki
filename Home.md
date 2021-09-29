@@ -36,5 +36,6 @@ output
 Tell webpack where to put the compiled code
 
 Loaders
+ Basically module it will take source file and modified the source.
 
 
