@@ -25,6 +25,16 @@ Webpack is module bundler for all module system.
 Webpack config
 
 webpack.config.js
+**Core Concept**
+
 It will start with single entry file
-index-->some module-->othermodule
-entry: where we define the entry file.
+index-->some module-->other module
+entry
+Tell webpack where to start
+
+output
+Tell webpack where to put the compiled code
+
+Loaders
+
+
